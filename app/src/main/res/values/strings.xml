@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CrikStats</string>
+    <string name="title_feature_player">feature-player</string>
+    <string name="title_activity_player_stats">PlayerStatsActivity</string>
+</resources>
